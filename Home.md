@@ -7,5 +7,5 @@ This Wiki is aimed at supporting the WHOIS Service specification, especially in 
 | WHOIS           | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
 | Service version | 4.0.0         | N/A           |
-| Specification revision | [3.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/3.0) | N/A |
+| Specification revision | [4.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/4.0) | N/A |
 
