@@ -2,7 +2,7 @@ These are the release notes for the DK Hostmaster WHOIS API Service, they are ad
 
 Historic releases will not be added at this time.
 
-# Release 4.0.0 of the EPP service
+# Release 4.0.0 of the WHOIS API service
 
 - Introduces presentation of the registrar by name for domain names under registrar management, please see [the article on registrar management](https://www.dk-hostmaster.dk/en/managing-your-customers-domain-name). For technical details see [WHOIS Service Specification 4.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/4.0#example-query-for-domain-name-information)
 - Introduces presentation of domain names offered to a waiting list position. For technical details see [WHOIS Service Specification 4.0](https://github.com/DK-Hostmaster/whois-service-specification/tree/4.0#example-domain-name-query-for-domain-offered-to-waiting-list)
