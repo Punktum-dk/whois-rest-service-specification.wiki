@@ -6,5 +6,5 @@ This Wiki is aimed at supporting the WHOIS API Service specification, especially
 
 | WHOIS           | Production    | Sandbox       |
 | --------------- | ------------- | ------------- |
-| Service version | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) | N/A |
-| Specification revision | [4.1](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/4.1) | N/A |
+| Service version | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) | [4.0.0](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) |
+| Specification revision | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/4.2) | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/4.2) |
