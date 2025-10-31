@@ -1,10 +1,25 @@
-# DK Hostmaster WHOIS API Service Wiki
+# Punktum dk RESTful WHOIS Service Wiki
 
-This Wiki is aimed at supporting the WHOIS API Service specification, especially in regard to client development and usage.
+## Release Notes
+These are the release notes for the Punktum dk RESRful WHOIS Service. The service specification can be found here: https://github.com/Punktum-dk/whois-restful-service-specification
 
-## Service Deployment
+## RESTful Whois Service Version 5.3.0
+### Release Date: 03-11-2025
+### Disclosure of registrant email data in accordance with the NIS2 Directive
+Email addresses for companies, organizations, and public entity registrants will be made publicly available if they meet the following criteria:
 
-| WHOIS           | Production    | Sandbox       |
-| --------------- | ------------- | ------------- |
-| Service version | [4.0.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) | [4.0.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/wiki/Release-Notes#release-400-of-the-whois-api-service) |
-| Specification revision | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/4.2) | [4.2](https://github.com/DK-Hostmaster/whois-rest-service-specification/releases/tag/4.2) |
+1. Danish Registrants (Based on CVR Data)
+Email addresses will be public for Danish registrants who are listed in and locked to the Central Business Register (CVR), unless they are categorized as one of the following:
+- Sole Proprietorship (Enkeltmandsvirksomhed)
+- Deceased Estate (Dødsbo)
+- Personally Owned Small Business (Personligt ejet mindre virksomhed)
+- Bankruptcy estate under trustee administration (Konkursbo under kuratorbehandling) 
+
+2. Non-Danish Registrants
+Email addresses will be public for Non-Danish registrants with a registered VAT number, excluding those classified as a Sole Proprietorship (Enkeltmandsvirksomhed).
+
+###Email Display Rules
+- Email addresses for all other entities will remain hidden as a precautionary measure.
+- For the registrants whose email is made public (as defined in Criteria 1 and 2), the secondary email address specified in the user account will be displayed by default.
+- If no secondary email is provided, the primary email address will be shown instead.
+
